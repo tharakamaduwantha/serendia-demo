@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/serendia-demo/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"$Sreact.suspense"
+d:"/serendia-demo/_next/static/chunks/3j8jimyf7fwxq.js"
+e:"/serendia-demo/_next/static/chunks/3n40ibmin9t1p.js"
+f:"/serendia-demo/_next/static/chunks/0_0w26_j03-li.js"
+10:I[91613,["$d","$e","$f"],"default"]
+11:I[97367,["$3"],"OutletBoundary"]
+14:"ViewportBoundary"
+15:I[97367,["$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3"],"$16"]
+18:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$c",null,{"fallback":["$","div",null,{"className":"container-x py-24 text-center text-slate-500","role":"status","children":[["$","span",null,{"className":"mx-auto mb-3 block h-8 w-8 animate-spin rounded-full border-2 border-lagoon-200 border-t-lagoon-600"}],"Loading…"]}],"children":["$","$L10",null,{"slug":"bajaj-re-tuk-tuk"}]}],[["$","script","script-0",{"src":"/serendia-demo/_next/static/chunks/0_0w26_j03-li.js","async":true}]],["$","$L11",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"bajaj-re-tuk-tuk","s":["listing"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"vehicles","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bajaj RE Tuk-tuk hire in Sri Lanka — Serendia"}],["$","meta","1",{"name":"description","content":"Book hotels, villas, eco lodges and vehicles with drivers across Sri Lanka. Compare prices in LKR or USD and pay now or at the property."}],["$","meta","2",{"property":"og:title","content":"Serendia — Stays & rides across Sri Lanka"}],["$","meta","3",{"property":"og:description","content":"Hotels, villas, eco lodges and cars with drivers. Pay now or at the property."}],["$","meta","4",{"property":"og:site_name","content":"Serendia"}],["$","meta","5",{"property":"og:image","content":"https://tharakamaduwantha.github.io/serendia-demo/opengraph-image?4768f172a2976ec9"}],["$","meta","6",{"property":"og:image:type","content":"image/png"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"Serendia — hotels, villas and vehicle hire in Sri Lanka"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Serendia — Stays & rides across Sri Lanka"}],["$","meta","13",{"name":"twitter:description","content":"Hotels, villas, eco lodges and cars with drivers. Pay now or at the property."}],["$","meta","14",{"name":"twitter:image","content":"https://tharakamaduwantha.github.io/serendia-demo/opengraph-image?4768f172a2976ec9"}],["$","meta","15",{"name":"twitter:image:alt","content":"Serendia — hotels, villas and vehicle hire in Sri Lanka"}],["$","meta","16",{"name":"twitter:image:type","content":"image/png"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/serendia-demo/icon.svg?icon.0d-c22pftxvyd.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$8"}},"u":"$@1a","b":"X9Rnv17iWKVLipSqlQ9kr"}
+12:null
+1a:true
+8:300
+8:C
+a:"$undefined"
+6:"$undefined"
+19:"$undefined"
+13:"$undefined"

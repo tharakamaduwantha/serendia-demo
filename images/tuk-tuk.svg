@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd4dc"/>
+      <stop offset="1" stop-color="#ecf7f8"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f97a8"/>
+      <stop offset="1" stop-color="#0d6373"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="640" cy="110" r="52" fill="#ffc84a"/>
+  <!-- palms -->
+  <g stroke="#0a404b" stroke-width="9" fill="none" stroke-linecap="round">
+    <path d="M95 400 C105 300 110 230 130 160"/>
+    <path d="M700 400 C690 320 680 260 690 200"/>
+  </g>
+  <g fill="#137a8c">
+    <path d="M130 160 c-40 -20 -80 -10 -100 15 c40 -10 70 -5 100 -15z"/>
+    <path d="M130 160 c30 -35 75 -40 105 -25 c-40 5 -70 10 -105 25z"/>
+    <path d="M130 160 c-10 -40 5 -75 30 -90 c-12 35 -18 60 -30 90z"/>
+    <path d="M690 200 c-35 -25 -75 -20 -95 0 c35 -5 65 -2 95 0z"/>
+    <path d="M690 200 c25 -35 65 -45 95 -35 c-35 8 -65 15 -95 35z"/>
+  </g>
+  <rect y="390" width="800" height="110" fill="#f7f5f0"/>
+  <rect y="388" width="800" height="6" fill="#e8e2d4"/>
+  <!-- shadow -->
+  <ellipse cx="400" cy="410" rx="230" ry="14" fill="#0a404b" opacity=".18"/>
+  <!-- canopy -->
+  <path d="M230 170 Q250 120 330 115 L560 115 Q600 118 610 160 L615 215 L230 215 Z" fill="#13212b"/>
+  <!-- body -->
+  <path d="M215 215 L620 215 Q640 215 645 240 L660 330 Q662 360 635 362 L205 362 Q180 362 180 335 L185 255 Q190 215 215 215 Z" fill="url(#body)"/>
+  <!-- front nose -->
+  <path d="M180 260 Q150 268 145 300 L142 345 Q145 362 175 362 L195 362 L195 255 Z" fill="#0b505e"/>
+  <!-- windshield -->
+  <path d="M245 140 Q262 128 300 126 L300 205 L238 205 Z" fill="#cfeaee" opacity=".9"/>
+  <!-- passenger opening -->
+  <path d="M400 135 L585 135 Q598 140 600 165 L600 300 L400 300 Z" fill="#08313a" opacity=".85"/>
+  <!-- seat -->
+  <rect x="460" y="240" width="125" height="45" rx="10" fill="#cf7806"/>
+  <rect x="560" y="180" width="25" height="70" rx="8" fill="#cf7806"/>
+  <!-- driver -->
+  <circle cx="340" cy="170" r="20" fill="#7a4a2a"/>
+  <path d="M312 205 Q340 188 368 205 L372 260 L310 260 Z" fill="#fbb424"/>
+  <!-- stripe -->
+  <rect x="200" y="315" width="440" height="12" fill="#fbb424"/>
+  <text x="430" y="352" font-family="Georgia, serif" font-size="24" fill="#ffffff" font-weight="700">Serendia</text>
+  <!-- headlight -->
+  <circle cx="158" cy="300" r="12" fill="#fff8e8" stroke="#13212b" stroke-width="4"/>
+  <!-- wheels -->
+  <g>
+    <circle cx="260" cy="372" r="38" fill="#13212b"/>
+    <circle cx="260" cy="372" r="16" fill="#cbd5e1"/>
+    <circle cx="560" cy="372" r="38" fill="#13212b"/>
+    <circle cx="560" cy="372" r="16" fill="#cbd5e1"/>
+  </g>
+</svg>
